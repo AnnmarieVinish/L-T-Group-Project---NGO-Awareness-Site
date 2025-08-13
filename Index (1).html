@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope for All - NGO Awareness</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Hope for All</h1>
+        <nav>
+            <a href="#impact">Impact</a>
+            <a href="#get-involved">Get Involved</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h2>Together We Can Make a Difference</h2>
+        <p>Join hands with us to bring hope and help to those in need.</p>
+        <a href="#get-involved" class="cta">Get Involved</a>
+    </section>
+
+    <!-- IMPACT SECTION -->
+    <section id="impact">
+        <h2>Our Impact</h2>
+        <div class="stats">
+            <div class="stat">
+                <span class="counter" data-target="5000">0</span>
+                <p>Lives Touched</p>
+            </div>
+            <div class="stat">
+                <span class="counter" data-target="120">0</span>
+                <p>Volunteers</p>
+            </div>
+            <div class="stat">
+                <span class="counter" data-target="50">0</span>
+                <p>Communities Served</p>
+            </div>
+        </div>
+
+        <table>
+            <caption>Yearly Outreach Data</caption>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>Lives Helped</th>
+                    <th>Funds Raised</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2022</td>
+                    <td>3,200</td>
+                    <td>$45,000</td>
+                </tr>
+                <tr>
+                    <td>2023</td>
+                    <td>5,000</td>
+                    <td>$60,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- TAB CONTENT WITH :TARGET -->
+    <section id="campaigns">
+        <h2>Our Campaigns</h2>
+        <div class="tabs">
+            <a href="#campaign1">Education Drive</a>
+            <a href="#campaign2">Food Distribution</a>
+        </div>
+        <div id="campaign1" class="tab-content">
+            <h3>Education Drive</h3>
+            <p>Providing school supplies and scholarships for underprivileged children.</p>
+        </div>
+        <div id="campaign2" class="tab-content">
+            <h3>Food Distribution</h3>
+            <p>Delivering nutritious meals to struggling families in rural areas.</p>
+        </div>
+    </section>
+
+    <!-- GET INVOLVED SECTION -->
+    <section id="get-involved">
+        <h2>Get Involved</h2>
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Why do you want to volunteer?</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit">Join Us</button>
+        </form>
+
+        <div class="donations">
+            <h3>Support Us</h3>
+            <button class="donate">Donate ₹500</button>
+            <button class="donate">Donate ₹1000</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Hope for All NGO | Together for a better tomorrow</p>
+    </footer>
+
+    <!-- COUNTER SCRIPT -->
+    <script>
+        const counters = document.querySelectorAll('.counter');
+        counters.forEach(counter => {
+            counter.innerText = '0';
+            const updateCounter = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / 200;
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(updateCounter, 10);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            updateCounter();
+        });
+    </script>
+
+</body>
+</html>

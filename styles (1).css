@@ -1,0 +1,46 @@
+/* Reset & Base Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #fafafa; color: #333; }
+a { text-decoration: none; color: #fff; }
+
+/* Header */
+header { background: #00695c; color: #fff; padding: 1rem; display: flex; justify-content: space-between; align-items: center; }
+nav a { margin: 0 10px; font-weight: bold; }
+
+/* Hero */
+.hero { background: url('images/hero.jpg') center/cover no-repeat; color: #fff; text-align: center; padding: 4rem 1rem; }
+.cta { background: #ff9800; padding: 10px 20px; border-radius: 5px; font-size: 1.2rem; }
+
+/* Stats */
+.stats { display: flex; justify-content: space-around; margin: 2rem 0; }
+.stat { text-align: center; }
+.counter { font-size: 2rem; font-weight: bold; color: #00695c; }
+
+/* Table */
+table { width: 90%; margin: 0 auto; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+th { background: #00695c; color: white; }
+caption { font-weight: bold; margin-bottom: 8px; }
+
+/* Tabs */
+.tabs a { margin: 0 5px; padding: 8px 12px; background: #eee; color: #333; }
+.tab-content { display: none; padding: 1rem; background: #fff; margin-top: 10px; border: 1px solid #ccc; }
+:target { display: block; }
+
+/* Form */
+form { background: #fff; padding: 1rem; width: 90%; margin: 0 auto; border-radius: 5px; }
+label { display: block; margin-top: 10px; }
+input, textarea, button { width: 100%; padding: 8px; margin-top: 5px; }
+button { background: #00695c; color: #fff; border: none; margin-top: 10px; }
+
+/* Donations */
+.donations { text-align: center; margin-top: 20px; }
+.donate { background: #ff9800; color: #fff; padding: 10px; margin: 5px; border: none; border-radius: 5px; }
+
+/* Footer */
+footer { background: #00695c; color: #fff; text-align: center; padding: 1rem; margin-top: 2rem; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stats { flex-direction: column; }
+}
